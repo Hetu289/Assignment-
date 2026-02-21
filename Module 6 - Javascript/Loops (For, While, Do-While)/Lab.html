@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Loops Lab Assignment</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#84fab0,#8fd3f4);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>✨ JavaScript Loops Lab</h2>
+    <p>Open Console (F12) to see output</p>
+</div>
+
+<script>
+
+    // Task 1: for loop → print 1 to 10
+    console.log("Task 1: Numbers from 1 to 10");
+    for(let i = 1; i <= 10; i++){
+        console.log(i);
+    }
+
+    // Task 2: while loop → sum of even numbers 1 to 20
+    console.log("Task 2: Sum of even numbers between 1 and 20");
+    let i = 1;
+    let sum = 0;
+
+    while(i <= 20){
+        if(i % 2 === 0){
+            sum += i;
+        }
+        i++;
+    }
+    console.log("Sum:", sum);
+
+    // Task 3: do-while → ask input until number > 10
+    console.log("Task 3: Input until number greater than 10");
+    let num;
+
+    do{
+        num = Number(prompt("Enter a number greater than 10"));
+    }while(num <= 10);
+
+    console.log("You entered:", num);
+
+</script>
+
+</body>
+</html>

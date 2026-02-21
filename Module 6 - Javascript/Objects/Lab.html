@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Object Lab Assignment</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#89f7fe,#66a6ff);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>✨ JavaScript Object Lab</h2>
+    <p>Open Console (F12) to see output</p>
+</div>
+
+<script>
+
+    // Create car object
+    let car = {
+        brand: "Toyota",
+        model: "Fortuner",
+        year: 2020
+    };
+
+    // Access and print brand and model
+    console.log("Brand:", car.brand);
+    console.log("Model:", car.model);
+
+    // Update year property
+    car.year = 2023;
+
+    // Add new property color
+    car.color = "Black";
+
+    // Print updated object
+    console.log("Updated Car Object:", car);
+
+</script>
+
+</body>
+</html>

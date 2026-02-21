@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Listener Lab</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#cfd9df,#e2ebf0);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .card{
+            background:white;
+            padding:40px;
+            border-radius:15px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        button{
+            padding:12px 25px;
+            font-size:16px;
+            border:none;
+            border-radius:8px;
+            background:#4CAF50;
+            color:white;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:#45a049;
+            transform:scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <h2>✨ JavaScript Event Listener Lab</h2>
+    <button id="btn">Click Me</button>
+</div>
+
+<script>
+    // Select button
+    let button = document.getElementById("btn");
+
+    // Add event listener
+    button.addEventListener("click", function(){
+        alert("Button clicked!");
+    });
+</script>
+
+</body>
+</html>

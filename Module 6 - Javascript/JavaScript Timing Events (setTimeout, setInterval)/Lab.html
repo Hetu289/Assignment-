@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Timing Functions Lab</title>
+
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            transition:1s;
+        }
+
+        #clock{
+            font-size:40px;
+            font-weight:bold;
+            background:white;
+            padding:20px 40px;
+            border-radius:15px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>✨ Digital Clock</h2>
+<div id="clock">00:00:00</div>
+
+<script>
+
+    // =========================
+    // Task 1: Change background after 5 seconds
+    // =========================
+    setTimeout(function(){
+        document.body.style.background = "#a1c4fd";
+    }, 5000);
+
+
+    // =========================
+    // Task 2: Digital clock using setInterval
+    // =========================
+    function updateClock(){
+        let now = new Date();
+
+        let h = String(now.getHours()).padStart(2,"0");
+        let m = String(now.getMinutes()).padStart(2,"0");
+        let s = String(now.getSeconds()).padStart(2,"0");
+
+        document.getElementById("clock").innerHTML = h + ":" + m + ":" + s;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+
+</script>
+
+</body>
+</html>

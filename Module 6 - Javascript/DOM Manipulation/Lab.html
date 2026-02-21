@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DOM Lab Assignment</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#a1c4fd,#c2e9fb);
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+            margin:0;
+        }
+
+        .card{
+            background:white;
+            padding:40px;
+            border-radius:15px;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+            text-align:center;
+        }
+
+        p{
+            font-size:22px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <!-- Paragraph -->
+    <p id="text">Hello, World!</p>
+</div>
+
+<script>
+    // Select paragraph
+    let para = document.getElementById("text");
+
+    // Change text
+    para.innerHTML = "JavaScript is fun!";
+
+    // Change color
+    para.style.color = "blue";
+</script>
+
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Division by Zero Error Handling</title>
+</head>
+<body>
+
+<h3>Division by Zero Example</h3>
+<p id="result"></p>
+
+<script>
+try {
+    let num = 10;
+    let divisor = 0;
+
+    // Manually check and throw error
+    if (divisor === 0) {
+        throw new Error("Cannot divide by zero!");
+    }
+
+    let result = num / divisor;
+    document.getElementById("result").innerHTML = "Result: " + result;
+
+} catch (error) {
+    document.getElementById("result").innerHTML = "Error: " + error.message;
+
+} finally {
+    console.log("Division operation attempted.");
+}
+</script>
+
+</body>
+</html>

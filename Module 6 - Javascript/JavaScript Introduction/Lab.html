@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JavaScript Lab Assignment</title>
+
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: linear-gradient(135deg,#667eea,#764ba2);
+            font-family: Arial, sans-serif;
+            color:white;
+        }
+
+        .card{
+            background: rgba(255,255,255,0.15);
+            padding:40px;
+            border-radius:20px;
+            text-align:center;
+            backdrop-filter: blur(10px);
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        h1{
+            margin-bottom:10px;
+        }
+
+        p{
+            opacity:0.9;
+        }
+
+        @keyframes float{
+            0%{transform: translateY(0);}
+            50%{transform: translateY(-10px);}
+            100%{transform: translateY(0);}
+        }
+    </style>
+</head>
+
+<body onload="showWelcome()">
+
+    <div class="card">
+        <h1>✨ JavaScript Lab Task</h1>
+        <p>Alert message will appear when page loads</p>
+    </div>
+
+    <script>
+        function showWelcome(){
+            alert("Welcome to JavaScript!");
+        }
+    </script>
+
+</body>
+</html>
